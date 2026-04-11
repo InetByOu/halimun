@@ -25,7 +25,8 @@ Halimun mengimplementasikan konsep:
 
 ``` iptables -t nat -A PREROUTING -p udp --dport 6000:19999 -j DNAT --to-destination 127.0.0.1:5667
 ufw allow 6000:19999/udp
-ufw allow 5667/udp ```
+ufw allow 5667/udp
+```
 ## ⚙️ Arsitektur
 - Go 80%
 - Yaml 10%
