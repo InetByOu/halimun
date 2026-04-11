@@ -1,0 +1,23 @@
+{
+  "server": {
+    "host": "ip atau host vps",
+    "port": 5667
+  },
+
+  "auth": {
+    "username": "admin",
+    "password": "gstgg47e"
+  },
+
+  "network": {
+    "keepalive": 5,
+    "mtu": 1400
+  },
+
+  "hopping": {
+    "enabled": true,
+    "start": 6000,
+    "end": 19999,
+    "interval": 10
+  }
+}
