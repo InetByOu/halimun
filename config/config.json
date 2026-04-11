@@ -1,0 +1,10 @@
+{
+  "listen": ":5667",
+  "security": {
+    "salt": "halimun-secure",
+    "iterations": 120000
+  },
+  "network": {
+    "keepalive": 5
+  }
+}
