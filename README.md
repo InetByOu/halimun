@@ -23,9 +23,9 @@ Halimun mengimplementasikan konsep:
 ---
 
 ## ⚙️ Arsitektur
-Go 80%
-Yaml 10%
-Time 10%
+- Go 80%
+- Yaml 10%
+- Time 10%
 
-#Project Mentah, Help!
-#Otak udah nyerah
+# Project Mentah, Help!
+# Otak udah nyerah
