@@ -1,0 +1,11 @@
+{
+  "users": [
+    {
+      "name": "admin",
+      "password": "gstgg47e",
+      "expire_at": 0,
+      "is_admin": true,
+      "force_change": true
+    }
+  ]
+}
